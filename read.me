@@ -1,0 +1,50 @@
+Estudo Java
+
+Variáveis
+
+Em Java, toda variável precisa ter um tipo declarado — seja inferido ou definido pelo programador.
+
+java// Tipo inferido (var)
+var idade = 20; // Java infere que é um int
+
+// Tipo definido pelo programador
+int idade = 20;
+
+
+Regra importante
+
+Você pode alterar o valor de uma variável, mas não pode alterar sua tipagem.
+
+javaint idade = 20; // idade é do tipo int, valor 20
+idade = 30;     // ✅ valor alterado para 30
+idade = "vinte" // ❌ ERRO! não pode trocar int por String
+
+🔢 Tipos Primitivos
+Inteiros
+Usados para representar números sem casas decimais: 100, 225, 14224...
+TipoBitsFaixa de valoresbyte8-128 a 127short16-32.768 a 32.767int32-2.147.483.648 a 2.147.483.647long64maior faixa disponível
+javabyte minhaVar = 170; // ❌ ERRO! 170 está fora da faixa do byte (-128 a 127)
+byte minhaVar = 100; // ✅ OK!
+long meuLong = 10000000000L; // ⚠️ longs precisam do sufixo L
+
+Decimais
+Usados para representar números com casas decimais: 1.2, 3.4, 5.6...
+TipoBitsPrecisãofloat32Simplesdouble64Dupla (mais preciso)
+javafloat  meuFloat  = 3.14f;  // ⚠️ floats precisam do sufixo f
+double meuDouble = 3.14;   // ✅ double é o padrão para decimais
+
+Texto
+TipoDescriçãoAspasStringPalavras e frasesDuplas "charUm único caractereSimples '
+javaString nome    = "João";  // ✅ aspas duplas
+char   inicial = 'J';     // ✅ aspas simples, apenas 1 caractere
+char   erro    = "João";  // ❌ ERRO! String não cabe em char
+
+Boolean
+Representa apenas dois valores: verdadeiro ou falso.
+javaboolean ativo   = true;
+boolean inativo = false;
+
+
+Dica: prefira double a float e int a long — use os maiores apenas quando necessário! Pois quando utilizado de maneira certa usamos menos memoria do sistema
+
+
